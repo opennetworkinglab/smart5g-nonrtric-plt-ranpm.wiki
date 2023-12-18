@@ -1,1 +1,1 @@
-Welcome to the smart5g-nonrtric-plt-ranpm wiki!
+Welcome to the SMART-5G project wiki.
