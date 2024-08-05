@@ -1,5 +1,5 @@
 # Prerequisites
-These tools must be installed (summary from the _ranpm/install/README.md_):
+These tools must be installed (summary from the _[README.md](https://github.com/opennetworkinglab/smart5g-nonrtric-plt-ranpm/blob/master/install/README.md)_):
 * kubernetes
 * helm3
 * bash
@@ -20,6 +20,8 @@ Istio then needs to be installed for k8s. Details [here](https://istio.io/latest
 * `helm ls -n istio-system`
 * `helm status istiod -n istio-system`
 * `kubectl get deployments -n istio-system --output wide`
+
+# Deployment
 
 The solution can be then deployed by running `./install-nrt.sh` from the `install` folder. This will deploy the Non-RT RIC components, SMO components and a simulated O-DU network function.
 
