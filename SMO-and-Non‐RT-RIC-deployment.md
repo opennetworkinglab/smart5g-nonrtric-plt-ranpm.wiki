@@ -1,3 +1,5 @@
+This refers to the [j-release-alignment](https://github.com/opennetworkinglab/smart5g-nonrtric-plt-ranpm/tree/j-release-alignment) branch!
+
 # Prerequisites
 These tools must be installed (summary from the _[README.md](https://github.com/opennetworkinglab/smart5g-nonrtric-plt-ranpm/blob/master/install/README.md)_):
 * kubernetes
